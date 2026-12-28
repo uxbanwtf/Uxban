@@ -119,6 +119,35 @@
   ],
   "singles": [
     {
+      "id": "6853087699",
+      "name": "WHO WANT SMOKE/LEAVE NOBODY",
+      "album_type": "single",
+      "release_date": "2026-12-28",
+      "total_tracks": 2,
+      "images": [
+        {
+          "url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/1d/0c/4d1d0ccf-9a59-f6b4-8242-52e541888c24/artwork.jpg/600x600bb.jpg"
+        }
+      ],
+      "external_urls": {
+        "spotify": "https://open.spotify.com/search/WHO%20WANT%20SMOKE%2FLEAVE%20NOBODY%20Uxban"
+      },
+      "artists": [
+        {
+          "id": "1757422943",
+          "name": "Uxban"
+        }
+      ],
+      "featuring": [],
+      "featuredOn": false,
+      "primaryArtist": "Uxban",
+      "links": {
+        "spotify": "https://open.spotify.com/search/WHO%20WANT%20SMOKE%2FLEAVE%20NOBODY%20Uxban",
+        "appleMusic": "https://music.apple.com/us/album/who-want-smoke-leave-nobody-single/6853087699?uo=4",
+        "youtubeMusic": ""
+      }
+    },
+    {
       "id": "6850401150",
       "name": "Colorblind!",
       "album_type": "single",
